@@ -1,0 +1,8 @@
+{
+ "name": {"en-US": "Crypto Portfolio Tracker — Private & Local"},
+ "summary": {"en-US": "Track crypto holdings privately: total value on the toolbar badge, profit/loss per coin and allocation. No account, no wallet connect — data stays in your browser."},
+ "description": {"en-US": "A simple, private crypto portfolio tracker that lives in your toolbar.\n\n• Total portfolio value (or profit/loss) right on the toolbar badge, refreshed every 5 minutes\n• Profit/loss per coin and overall, based on what you paid\n• Allocation % for every coin\n• Hundreds of coins: BTC, ETH, SOL, TON, XRP, DOGE, BNB and anything with a USDT market on Binance or OKX\n• Export your portfolio to a JSON file\n\nPrivacy first: no account, no wallet connection, no exchange API keys, no tracking. Your holdings are stored only in your browser's local storage. The only network requests are to public price endpoints (Binance, OKX).\n\nThe popup contains a link to free DCA/profit calculators and one clearly marked affiliate link to buy crypto.\n\nNot financial advice."},
+ "categories": ["alerts-updates"],
+ "homepage": {"en-US": "https://crypto-dca-calculator.pages.dev/"},
+ "support_url": {"en-US": "https://github.com/kraiwen23/crypto-portfolio-extension/issues"}
+}
