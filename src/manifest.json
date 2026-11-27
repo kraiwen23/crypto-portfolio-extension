@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Crypto Portfolio Tracker — Private & Local",
+  "short_name": "Crypto Portfolio",
+  "version": "1.0.0",
+  "description": "Track your crypto holdings privately: total value on the toolbar badge, profit/loss per coin and allocation. Data stays in your browser — no account, no wallet connect.",
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": { "default_popup": "popup.html", "default_title": "Crypto Portfolio", "default_icon": { "16": "icons/16.png", "32": "icons/32.png" } },
+  "background": { "service_worker": "bg.js", "scripts": ["prices.js", "bg.js"] },
+  "permissions": ["storage", "alarms"],
+  "host_permissions": ["https://data-api.binance.vision/*", "https://www.okx.com/*"],
+  "browser_specific_settings": { "gecko": { "id": "crypto-portfolio@kraiwen23.github.io", "strict_min_version": "121.0", "data_collection_permissions": { "required": ["none"] } } }
+}
