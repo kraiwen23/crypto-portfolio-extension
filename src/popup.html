@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+body{font:13px/1.4 system-ui,sans-serif;width:340px;margin:0;padding:12px;color:#1f2328}
+h1{font-size:14px;margin:0 0 6px}.tot{font-size:22px;font-weight:700}.sub{color:#59636e;font-size:12px}
+.up{color:#1a7f37}.dn{color:#cf222e}table{width:100%;border-collapse:collapse;margin:8px 0}
+td,th{padding:3px 2px;text-align:right;font-size:12px}th{color:#59636e;font-weight:500}td:first-child,th:first-child{text-align:left}
+.x{cursor:pointer;color:#8c959f;border:0;background:none;padding:0 2px}.bar{height:3px;background:#1f6feb;border-radius:2px}
+form{display:flex;gap:4px;margin:6px 0}input{width:0;flex:1;padding:4px;border:1px solid #d0d7de;border-radius:4px;font-size:12px}
+button.add{padding:4px 8px;border:0;border-radius:4px;background:#1f6feb;color:#fff;cursor:pointer}
+.row{display:flex;justify-content:space-between;align-items:center;margin:6px 0;font-size:12px}
+a{color:#0969da}footer{border-top:1px solid #d0d7de;margin-top:8px;padding-top:6px;font-size:11px;color:#59636e}
+.err{color:#cf222e;font-size:12px;min-height:14px}
+</style></head><body>
+<h1>Crypto Portfolio</h1>
+<div class="tot" id="tot">—</div><div class="sub" id="pnl"></div>
+<table><thead><tr><th>Coin</th><th>Value</th><th>P/L</th><th>%</th><th></th></tr></thead><tbody id="rows"></tbody></table>
+<form id="f"><input id="sym" placeholder="BTC" maxlength="10" required><input id="qty" placeholder="Amount" required><input id="cost" placeholder="Paid $ (opt.)"><button class="add">Add</button></form>
+<div class="err" id="err"></div>
+<div class="row"><label>Badge: <select id="badge"><option value="total">Total value</option><option value="pnl">Profit / loss</option></select></label>
+<span><a href="#" id="exp">Export</a></span></div>
+<div class="sub" id="upd"></div>
+<footer>Your data never leaves this browser. Prices: Binance / OKX public API.<br>
+<a href="https://crypto-dca-calculator.pages.dev/?ref=portfolio-ext" target="_blank">DCA &amp; profit calculators</a> ·
+<a href="https://go.salesdoubler.net/in/offer/3024?aid=114404" target="_blank" rel="sponsored">Buy crypto on Paybis</a> <span title="Affiliate link: we may earn a commission at no cost to you">(affiliate)</span></footer>
+<script src="prices.js"></script><script src="popup.js"></script>
+</body></html>
