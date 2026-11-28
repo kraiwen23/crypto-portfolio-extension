@@ -9,4 +9,4 @@ Binance / OKX APIs (USDT pairs).
 
 Build: `python3 build.py` → `dist/crypto-portfolio-<ver>.zip` (Manifest V3, Firefox 121+ / Chromium).
 
-The popup has one affiliate link (Paybis), marked as such. MIT license.
+No ads, no affiliate links. MIT license.
